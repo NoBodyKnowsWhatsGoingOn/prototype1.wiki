@@ -1,1 +1,1 @@
-please update docs
+Copyright 2017 @ sowork
