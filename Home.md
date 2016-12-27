@@ -1,6 +1,8 @@
 Welcome to the prototype1 NOTES! 
 
-current packages after pip install -r local.txt
+current packages after **pip install -r local.txt**
+
+Notice: need to upgrade django-guardian manually with command **pip install django-guardian --upgrade**
 
 
 	$ pip freeze
@@ -18,7 +20,7 @@ current packages after pip install -r local.txt
 	django-debug-toolbar==1.6
 	django-environ==0.4.1
 	django-extensions==1.7.5
-	django-guardian==1.4.1
+	django-guardian==1.4.6
 	django-model-utils==2.6
 	django-redis==4.6.0
 	django-test-plus==1.0.16
