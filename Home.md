@@ -5,7 +5,7 @@ current packages after **pip install -r local.txt**
 Notice: need to upgrade django-guardian manually with command **pip install django-guardian --upgrade**
 
 
-	$ pip freeze
+		$ pip freeze
 	alabaster==0.7.9
 	awesome-slugify==1.6.5
 	Babel==2.3.4
@@ -25,6 +25,7 @@ Notice: need to upgrade django-guardian manually with command **pip install djan
 	django-redis==4.6.0
 	django-test-plus==1.0.16
 	django-userena==2.0.1
+	djangorestframework==3.5.3
 	docutils==0.13.1
 	easy-thumbnails==2.3
 	enum34==1.1.6
