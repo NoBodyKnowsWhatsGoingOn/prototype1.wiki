@@ -42,3 +42,15 @@ update json:
         "description": "basin is basin!!!!!!",
         "active": false
     }
+
+result:
+
+    {
+        "id": 1,
+        "title": "TestJob1",
+        "description": "basin is basin!!!!",
+        "createTime": "2016-12-28T18:36:58.044165Z",
+        "lastUpdateTime": "2016-12-28T20:15:41.044621",
+        "active": false
+    }
+
