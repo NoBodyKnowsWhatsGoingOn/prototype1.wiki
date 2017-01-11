@@ -22,7 +22,7 @@
     CREATE DATABASE test;
     CREATE USER test WITH PASSWORD 'test';
 
-    then in change settings in common.py:
+    then change settings in common.py:
     'default': {
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
         'NAME': "test",
