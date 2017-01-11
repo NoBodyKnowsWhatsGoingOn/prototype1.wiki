@@ -7,7 +7,7 @@
 
 2. When I sign up, I get a permission group does not exist exception.
 
-    Run python manage.py check_permission.
+    Run python manage.py check_permissions.
     
     see FAQ 5.5.1 https://media.readthedocs.org/pdf/django-userena/latest/django-userena.pdf
 
