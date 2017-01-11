@@ -14,8 +14,8 @@
     $ pip install django-guardian --upgrade
 
 ## Change database settings in config/settings/common.py
-Default is using **postgres**, to user a customized database,
-create a database and user with password:
+****Default is using **postgres**, to user a customized database,****
+****create a database and user with password:****
 sudo su - postgres
 psql
 CREATE DATABASE test;
